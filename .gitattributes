@@ -1,0 +1,13 @@
+# Keep text files consistent across operating systems.
+* text=auto eol=lf
+
+# Treat media and font assets as binary files.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.jfif binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
